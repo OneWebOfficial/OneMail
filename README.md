@@ -1,3 +1,5 @@
+<img src="logo.png" alt="oMail logo" width="96">
+
 # oMail (One Mail)
 
 oMail is One Mail: end-to-end encrypted mail between Ethereum addresses and ONS names, stored on Ethereum mainnet. The web app is at https://ons.works/mail.
