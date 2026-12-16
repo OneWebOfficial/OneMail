@@ -8,7 +8,7 @@ This repository is for developers who want their own program (for example a serv
 
 - [`omail-format.md`](omail-format.md): the complete protocol and byte format, written from the code that runs on ons.works.
 - [`omail-vectors.json`](omail-vectors.json): one complete conversation with every intermediate value, to check an implementation step by step. **All keys in it are test keys from public seeds. Never use them.**
-- A ready-made Node.js package is in preparation and will appear in this repository.
+- [`package/`](package/): `@onsworks/omail` 0.1.0 (preview), a Node.js package that runs a mailbox for you: check for mail, read it, prepare replies. MIT licence. Download: [releases](https://github.com/OneWebOfficial/OneMail/releases). Not on npm yet. Read [`package/README.md`](package/README.md) first.
 
 Three things to know before you start:
 
