@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" role="img" aria-label="oMail">
+  <title>oMail (One Mail)</title>
+  <defs>
+    <mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="36" height="36">
+      <rect width="36" height="36" fill="#fff"/>
+      <rect x="17.4" y="19.4" width="18.2" height="14.2" rx="3.6" fill="#000"/>
+    </mask>
+  </defs>
+  <g mask="url(#cut)">
+    <rect x="1" y="1" width="30" height="30" rx="9" fill="#141c33"/>
+    <path d="M10.5 10.5 15 8v16" fill="none" stroke="#eef0ea" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <rect x="19" y="21" width="15" height="11" rx="2.2" fill="#9ea6ff"/>
+  <path d="M21.2 23.6 26.5 27.4 31.8 23.6" fill="none" stroke="#141c33" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
